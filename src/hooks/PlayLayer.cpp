@@ -33,7 +33,6 @@ void HookPlayLayer::updateStartPos(int idx) {
         updateTestModeLabel();
     }
 
-    m_currentCheckpoint = nullptr;
     fields->m_startPosIdx = idx;
 
     GameObject* object = nullptr;
@@ -44,7 +43,7 @@ void HookPlayLayer::updateStartPos(int idx) {
         auto rand = std::rand() % fields->m_startPosObjects.size() + 1;
         object = idx > 0 ? fields->m_startPosObjects[rand] : nullptr;
     }
-    setStartPosObject(static_cast<StartPosObject*>(object));
+    setActiveStartPosObject(static_cast<StartPosObject*>(object));
 
     if(m_isPracticeMode)
         resetLevelFromStart();
