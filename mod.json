@@ -6,11 +6,11 @@
 		"android": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "capeling.startpos_switcher",
+	"id": "gnd5v.startpos_switcher",
 	"name": "Startpos Switcher",
 	"version": "v1.0.11",
 	"developer": "capeling",
-	"description": "Just a startpos switcher",
+	"description": "Just a remade for GD 2.2091 startpos switcher",
 	"settings": {
         "leftSwitch": {
             "type": "keybind",
