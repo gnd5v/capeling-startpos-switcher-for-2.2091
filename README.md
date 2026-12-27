@@ -1,2 +1,2 @@
-# Startpos Switcher
-Pretty self explanatory, allows you to switch between startpos's using customizable keybinds or the arrow buttons if you are on mobile
+# Startpos Switcher (made by capeling)
+Its a remake of mod, that capeling made, but for gd version 2.2091
