@@ -57,12 +57,12 @@
 		}
 	},
 	"links": {
-		"homepage": "https://x.com/capelingg",
-		"source": "https://github.com/capeling/Startpos-Switcher"
+		"homepage": "",
+		"source": "github.com/gnd5v/capeling-startpos-switcher-for-2.2091"
 	},
 	"issues": {
 		"info": "If you have an issue with the mod please report it here!",
-		"url": "https://github.com/capeling/Startpos-Switcher/issues"
+		"url": "github.com/gnd5v/capeling-startpos-switcher-for-2.2091/issues"
 	},
 	"tags": [
 		"enhancement",
