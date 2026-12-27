@@ -9,7 +9,7 @@
 	"id": "gnd5v.startpos_switcher",
 	"name": "Startpos Switcher",
 	"version": "v1.0.11",
-	"developer": "capeling",
+	"developer": "gnd5v",
 	"description": "Just a remade for GD 2.2091 startpos switcher",
 	"settings": {
         "leftSwitch": {
